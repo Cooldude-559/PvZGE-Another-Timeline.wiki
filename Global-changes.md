@@ -1,0 +1,1 @@
+All imps now have 90 health and higher speed
