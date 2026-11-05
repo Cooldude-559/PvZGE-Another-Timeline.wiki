@@ -10,7 +10,7 @@ Tile Turnip: cooldown 10 > 5
 
 Zombies;
 
-Cone Mech: E.M.Peach stun scale 1 > 1.5, speed 0.16 > 0.12, eat DPS 100 > 135, health 2500 > 3700
+Cone Mech: E.M.Peach stun scale 1 > 1.5, speed 0.16 > 0.17, eat DPS 100 > 135, health 2500 > 3700
 
 Other;
 
