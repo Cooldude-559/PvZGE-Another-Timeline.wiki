@@ -2,7 +2,17 @@ Moonbean: plant bomb radius 40 > 20, zombie bomb radius 80 > 100, zombie bomb ra
 
 Solar Tomato: sun cost 100 > 75, sun per zombie 50 > 25, stun time 8 > 8.5, cooldown 25 > 20
 
+Bonk choy: PF hit count 25 > 95, tomb detect range 3 > 3.5, hit interval 0.3 > 0.23, cooldown 5 > 7, sun cost 150 > 200, health 300 > 450
+
+Sling pea: cooldown 5 > 8, sun cost 125 > 225, PF shoot time 4 > 5.5, shoot interval MIN 4 > 6, shoot interval MAX 5 > 7.5
+
 Jack o, Lantern: DPS 300 > 150, sun cost 225 > 200, recharge 5 > 2, shoot time 4.3 > 4.5
+
+Laser Bean: damage 40 > 50, sun cost 200 > 275
+
+Seashooter: shoot interval 1.35 > 1.25, cooldown 5 > 8, sun cost 275 > 325
+
+Bamburrow: damage 30 > 50, PF damage 100 > 230, attack range 4 > 5, PF attack range 9 > 11, cooldown 5 > 8, sun cost 175 > 300
 
 Winter Melon: now an upgrade plant for Melon Pult
 
