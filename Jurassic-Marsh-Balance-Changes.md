@@ -2,7 +2,7 @@ Plants;
 
 Primal Wall-nut: name changed to "Chest-Nut", sun cost 75 > 100, health 4000 > 4500, can now be planted in water, cooldown 5 > 10, PF health 4000 > 7000
 
-Homing Thistle: shoot interval 1.35 > 1.15, PF projectile count 20 > 25, sun cost 250 > 350, cooldown 5 > 10
+Homing Thistle: shoot interval 1.35 > 1.15, PF projectile count 20 > 25, sun cost 250 > 350, cooldown 5 > 10, can now be planted in water
 
 Chomper: cooldown 5 > 9, sun cost 150 > 225, can now be planted in water
 
