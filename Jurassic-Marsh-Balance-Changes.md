@@ -14,7 +14,7 @@ Cold Snapdragon: damage 30 > 35, cooldown 5 > 13, sun cost 225 > 350, chill time
 
 Zombies;
 
-All JM basics live in water and get a 2X speed boost in water
+All JM basics live in water, have 220 health and get a 2X speed boost in water
 
 JM buckethead's armor in no longer metal
 
