@@ -4,7 +4,7 @@ Resistant Radish: sun cost 50 > 150, health 2000 > 5000
 
 Lychee: health between hits 100 > 90, starting cooldown 0.75 > 0.5
 
-Dragon Bruit: sun cost 200 > 275, throw interval 7 > 5.5, no longer a shadow plant
+Dragon Bruit throw interval 7 > 5.5, no longer a shadow plant
 
 Baby Dragon Bruit: throw interval 6 > 5.5, sun cost 50 > 75
 
