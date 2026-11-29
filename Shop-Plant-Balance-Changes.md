@@ -12,6 +12,10 @@ Laser Bean: damage 40 > 50, sun cost 200 > 275
 
 Seashooter: shoot interval 1.35 > 1.25, cooldown 5 > 8, sun cost 275 > 325
 
+Sweet Potato: cooldown 20 > 25, sun cost 150 > 200, health 4000 > 5500
+
+Headbutter Lettuce: damage 100 > 50, PF damage 300 > 200, butter chance 0.1 > 0.2, attack interval 0.5 > 1.5, sun cost 175 > 200, health 900 > 300
+
 Bamburrow: damage 30 > 50, PF damage 100 > 230, attack range 4 > 5, PF attack range 9 > 11, cooldown 5 > 8, sun cost 175 > 300
 
 Winter Melon: now an upgrade plant for Melon Pult
@@ -19,3 +23,5 @@ Winter Melon: now an upgrade plant for Melon Pult
 Spikerock: now an upgrade plant for Spikeweed
 
 Fire Peasooter: now an upgrade plant for Peashooter
+
+Explode O, Nut: now an upgrade plant for wallnut
