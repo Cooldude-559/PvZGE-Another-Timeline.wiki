@@ -18,6 +18,8 @@ Headbutter Lettuce: damage 100 > 50, PF damage 300 > 200, butter chance 0.1 > 0.
 
 Bamburrow: damage 30 > 50, PF damage 100 > 230, attack range 4 > 5, PF attack range 9 > 11, cooldown 5 > 8, sun cost 175 > 300
 
+Dandelion: blover recover time 15 > 20, sun cost 275 > 325
+
 Winter Melon: now an upgrade plant for Melon Pult
 
 Spikerock: now an upgrade plant for Spikeweed
