@@ -12,6 +12,8 @@ Fume-Shroom: damage 40 > 45
 
 Magnet-Shroom: sun cost 100 > 150, PF absorb duration 1.5 > 1.8, PF armor damage 300 > 500, rest time 10 > 6, can now kill jesters!!!
 
+Hypno-Shroom: sun cost 125 > 75
+
 Pea-Nut: sun cost 150 > 175, shoot interval at half health 1.35 > 0.45
 
 Zombies;
