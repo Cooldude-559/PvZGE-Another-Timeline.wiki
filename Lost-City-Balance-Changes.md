@@ -8,7 +8,7 @@ Stallia: slow time 12 > 11, slow time PF 12 > 15, cooldown 20 > 25
 
 Aloe: sun cost 75 > 50, cooldown 20 > 25, starting cooldown 0.5 > 0.75, heal interval 0.5 > 0.45
 
-Turkey-pult: cooldown 5 > 8
+Turkey-pult: cooldown 5 > 8, sun cost 150 > 175
 
 Gold leaf: cooldown 10 > 5
 
