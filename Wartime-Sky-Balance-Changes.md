@@ -10,6 +10,8 @@ Aceparagus: damage 20 > 15, PF damage 800 > 650, max clips 7 > 6, shoot interval
 
 Loquanado: cooldown 20 > 15, starting cooldown 1 > 0.5, sun cost 100 > 150, tornado duration 3.5 > 4.5, now temporarily removes fog in a 3x3 area
 
+Banana Launcher: damage 1100 > 1800, rest time 20 > 40, area 1x1 > 3x3, sun cost 500 > 650, cooldown 5 > 20
+
 Pea Commando: cooldown 5 > 15, sun cost 450 > 500, PF damage 600 > 500
 
 Zombies;
